@@ -9,9 +9,9 @@ Bring the last stages of a document together: page work, privacy review, compati
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
 
-## See the current Windows interface
+## Windows interface previews
 
-Actual application captures: Office 0.4.47 and Encryptor 0.1.1. Document contents are synthetic examples. These are interface previews, separate from the explanatory diagrams below.
+These application screenshots show earlier Office 0.4.47 and Encryptor 0.1.1 interfaces. They are historical previews, not captures of the latest package or installer. Document contents are synthetic examples. The explanatory diagrams below are separate from these application captures.
 
 ![Belge Secure Pdf Windows interface](docs/images/pdf-windows.jpg)
 
@@ -61,7 +61,7 @@ Use Belge Secure PDF on its own or alongside the [Office workspace](https://gith
 
 ## Before you rely on it
 
-Windows preview. Check the release information for the package you use and review important imported documents and exported results.
+Current prepared Windows packages: **Office 0.4.56** and **Encryptor 0.1.10**, using the shared **Bsecure 0.2.3** engine. These are development builds; review important imported documents and exported results. Installers are distributed separately. This repository currently contains product information and images, not application source or installer downloads.
 
 <details>
 <summary>Scope, protection and compatibility</summary>
