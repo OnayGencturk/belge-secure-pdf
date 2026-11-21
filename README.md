@@ -4,14 +4,9 @@
 
 Bring the last stages of a document together: page work, privacy review, compatible certificate signing, a signing record and a protected copy. PDF also connects scanned or archived material to the rest of your Office work.
 
-
-
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
-
-## See the current development workspace
-
-A real PDF rendered by the native document engine, shown in the current application frontend. These demonstration captures use read-only test transport; they are not evidence of an installed-package or hardware test. No mouse cursor or desktop-control overlay is included.
+## Explore the workspace
 
 ![Belge Secure PDF tools, light theme](docs/images/pdf-tools-light.png)
 
@@ -91,7 +86,7 @@ Use Belge Secure PDF on its own or alongside the [Office workspace](https://gith
 
 ## Before you rely on it
 
-Previously prepared Windows packages: **Office 0.4.56** and **Encryptor 0.1.10**, using the shared **Bsecure 0.2.3** engine. The current development interface and capabilities above include work newer than these packages. No new installer is implied by these screenshots. Review important imported documents and exported results. Installers are distributed separately. This repository currently contains product information and images, not application source or installer downloads.
+Review important imported documents and exported results before sharing them. Installers are distributed separately.
 
 <details>
 <summary>Scope, protection and compatibility</summary>
