@@ -9,24 +9,24 @@ Bring the last stages of a document together: page work, privacy review, compati
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
 
-## See the current Windows interface
+## See the current development workspace
 
-Actual native Windows application captures from the runtime prepared for Office 0.4.56 and Encryptor 0.1.10. Document contents are synthetic examples. Light and dark views are shown; explanatory diagrams below are separate.
+A real PDF rendered by the native document engine, shown in the current application frontend. These demonstration captures use read-only test transport; they are not evidence of an installed-package or hardware test. No mouse cursor or desktop-control overlay is included.
 
-![Belge Secure PDF, light interface](docs/images/pdf-windows.jpg)
-
-A synthetic review copy open in PDF.
+![Belge Secure PDF tools, light theme](docs/images/pdf-tools-light.png)
 
 <details>
-<summary>PDF: dark interface</summary>
+<summary>Explore the dark theme</summary>
 
-![Belge Secure PDF, dark interface](docs/images/pdf-windows-dark.jpg)
+![Belge Secure PDF tools, dark theme](docs/images/pdf-tools-dark.png)
 
 </details>
 
 ## Prepare the document for the person receiving it.
 
 Edit text and pages, merge or split documents, reorder pages and add comments, replies or drawn marks. Create form fields or review detected blank areas, then prepare the form people will use.
+
+Right-click where the work belongs. Add a comment, form field or unsigned signature field at the clicked page position, then adjust its settings in the collapsible right panel. Comments use the author name you provide. Move editable form fields and unsigned signature fields on the page; create a web link with visible text instead of an invisible destination alone. Existing signed fields and protected documents keep their editing restrictions.
 
 Inspect hidden information and candidate personal details before sharing. Choose supported cleanup categories such as metadata, attachments or comments, then review the output. Automated checks support your review; they do not replace it.
 
@@ -52,11 +52,34 @@ Use local OCR on suitable scanned documents and review the recognised result. Se
 
 Bookmarks, links and suitable drawing measurements support other document tasks. Accessibility, PDF/A and incomplete-redaction findings help identify what needs further review.
 
+## Keep the finishing tools close to the page.
+
+The **Tools** panel brings together digital signatures, document search, PDF-to-Word output, secure archiving, form filling, watermarks, local OCR, table extraction, size reduction and page cropping. Use the command strip or the contextual menu to reach the task, then collapse the side panel when you want more room for the document.
+
+## Choose the protection the recipient needs.
+
+Save an ordinary PDF when it should open normally. Choose **standard PDF encryption** when the recipient will use a compatible PDF reader with an opening password. Choose **Bsecure encryption** when you want the document contents protected by the same authenticated AES-256-GCM engine used by Office and the standalone Encryptor.
+
+A `.bsecure` copy is an encrypted container, rather than a PDF with editing restrictions. Open it with the correct password in Belge Secure Office or restore the PDF using Encryptor. Standard PDF and Bsecure are explicit alternatives; Business protection requirements still apply.
+
 ## Archive the eligible documents in a folder.
 
-Select source and destination folders independently. Process chosen documents or the complete eligible PDF/Word list, verify results and preserve originals by default.
+Select source and destination folders independently. Process chosen documents or the complete eligible PDF/Word list. Word files become PDFs; eligible PDFs can be preserved or protected. The source can be local, a compatible network location or a folder synchronized by another service. Subfolders are not scanned. Verify results and preserve originals by default.
+
+Choose **password-protected PDF archives** for compatible PDF readers, or **Bsecure archives** for the shared Belge encryption format. Each selected document becomes a separately protected output, using the archive password. Passwords are not written into the archive report. Verified outputs can be recognized when an interrupted job resumes.
+
+![Choose Bsecure archiving, light theme](docs/images/pdf-archive-bsecure-light.png)
+
+<details>
+<summary>Archiving in the dark theme</summary>
+
+![Choose Bsecure archiving, dark theme](docs/images/pdf-archive-bsecure-dark.png)
+
+</details>
 
 Business rules can govern the destination and protection choices. Original-removal actions are separate decisions; an interrupted or resumed job is not permission to silently discard the source.
+
+[Follow the PDF finishing and archiving workflows](docs/PDF-WORKFLOWS.md).
 
 ## Make delivery a deliberate step.
 
@@ -68,7 +91,7 @@ Use Belge Secure PDF on its own or alongside the [Office workspace](https://gith
 
 ## Before you rely on it
 
-Current prepared Windows packages: **Office 0.4.56** and **Encryptor 0.1.10**, using the shared **Bsecure 0.2.3** engine. These are development builds; review important imported documents and exported results. Installers are distributed separately. This repository currently contains product information and images, not application source or installer downloads.
+Previously prepared Windows packages: **Office 0.4.56** and **Encryptor 0.1.10**, using the shared **Bsecure 0.2.3** engine. The current development interface and capabilities above include work newer than these packages. No new installer is implied by these screenshots. Review important imported documents and exported results. Installers are distributed separately. This repository currently contains product information and images, not application source or installer downloads.
 
 <details>
 <summary>Scope, protection and compatibility</summary>
