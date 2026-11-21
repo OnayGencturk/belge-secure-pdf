@@ -1,6 +1,6 @@
 # PDF finishing and protected archives
 
-These workflows describe the current development source. Prepared installers may predate them. The illustrations show the application frontend with a native-rendered demonstration PDF and read-only test transport; they do not establish installed-package or hardware validation.
+Edit and review PDFs, choose how to protect the final copy, and archive eligible documents from a folder.
 
 ## Work where you clicked
 
