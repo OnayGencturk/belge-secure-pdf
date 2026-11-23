@@ -8,14 +8,24 @@ Bring the last stages of a document together: page work, privacy review, compati
 
 ## Explore the workspace
 
-![Belge Secure PDF tools, light theme](docs/images/pdf-tools-light.png)
+Keep page thumbnails and PDF tools beside the document, collapse the task panel and narrow the sidebar, or use full view for a wider page workspace.
+
+![Belge Secure PDF, expanded workspace](docs/images/workspace-pdf-expanded-light.jpg)
+
+| Compact panels | Full-screen workspace |
+| --- | --- |
+| [![Belge Secure PDF: compact panels, light theme](docs/images/workspace-pdf-compact-light.jpg)](docs/images/workspace-pdf-compact-light.jpg) | [![Belge Secure PDF: full-screen workspace, light theme](docs/images/workspace-pdf-fullscreen-light.jpg)](docs/images/workspace-pdf-fullscreen-light.jpg) |
 
 <details>
-<summary>Explore the dark theme</summary>
+<summary>See these views in the dark appearance</summary>
 
-![Belge Secure PDF tools, dark theme](docs/images/pdf-tools-dark.png)
+| Expanded workspace | Compact panels | Full-screen workspace |
+| --- | --- | --- |
+| [![Belge Secure PDF: expanded workspace, dark theme](docs/images/workspace-pdf-expanded-dark.jpg)](docs/images/workspace-pdf-expanded-dark.jpg) | [![Belge Secure PDF: compact panels, dark theme](docs/images/workspace-pdf-compact-dark.jpg)](docs/images/workspace-pdf-compact-dark.jpg) | [![Belge Secure PDF: full-screen workspace, dark theme](docs/images/workspace-pdf-fullscreen-dark.jpg)](docs/images/workspace-pdf-fullscreen-dark.jpg) |
 
 </details>
+
+[Compare all working views](docs/WORKSPACE-VIEWS.md) · [Explore the Office family](https://github.com/OnayGencturk/belge-secure-office)
 
 ## Prepare the document for the person receiving it.
 
