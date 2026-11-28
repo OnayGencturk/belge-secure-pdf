@@ -90,6 +90,14 @@ Business rules can govern the destination and protection choices. Original-remov
 
 Choose PDF when delivery means more than exporting a page: you want to review what goes out, choose an appropriate signature, keep a document record and manage the protected or archived result.
 
+## Keep the finishing workflow in the same family.
+
+The shared left navigation includes file information, print/output, export, editor preferences and working methods. Fold the navigation when you need room, or keep the collapsible right Tools panel beside the page. Settings use focused tabs for appearance, editing, work/security, connections, support and product information.
+
+Open a permitted PDF from a separately installed Library server, finish it in the PDF editor and save it back under that area's permissions. Local files and Business local work remain available. Use the document's save status to distinguish a finished save from work still in progress.
+
+[Working methods and Library](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/LIBRARY.md) · [Settings and appearance](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SETTINGS.md).
+
 ## Part of the Belge Secure family
 
 Use Belge Secure PDF on its own or alongside the [Office workspace](https://github.com/OnayGencturk/belge-secure-office). The five document editors can work as tabs in one Office window.
@@ -118,6 +126,8 @@ OCR, privacy review and accessibility/PDF/A findings have coverage limits. Inspe
 No. Standard password-protected PDF output, PDF editing permissions and Bsecure content encryption are separate choices. The Bsecure wrapper protects file content and needs the correct password to open.
 
 </details>
+
+[Working methods and settings](docs/WORKING-METHODS.md)
 
 ## Use and support
 
