@@ -12,6 +12,10 @@ Use **Edit objects** to select and move an editable form field or unsigned signa
 
 A new web link has a destination and visible text. If no separate label is supplied, the URL is used as its label. Adding the text and clickable link is one undoable operation.
 
+## Sign and verify a PDF
+
+Use a drawn, typed or uploaded mark for a visual signature. For certificate-based signing, select a compatible Windows certificate, card, token, or PFX/P12 file. Review the signature result in the signed copy. [See both workflows and the regional guidance](PDF-SIGNING.md).
+
 ## Choose PDF or Bsecure protection
 
 The protected-save dialog offers **Standard PDF encryption (.pdf)** and **Belge Secure encryption (.bsecure)**. Standard PDF uses an opening password for compatible PDF readers. Bsecure places the PDF inside the same encrypted container format used by Office and Encryptor. The correct password is needed to decrypt it.

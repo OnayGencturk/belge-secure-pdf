@@ -43,6 +43,8 @@ Select a compatible card or certificate, or use a drawn, typed or uploaded visua
 
 Optionally frame the original pages with a signing cover and closing page. Include the method, page counts and available certificate details, choose optional device/account information and prepare a separate operation receipt. Inspect signature integrity and certificate-trust results separately.
 
+[Follow the illustrated visual and certificate signing guide](docs/PDF-SIGNING.md) in English, Türkçe, Français, Nederlands (BE) or Deutsch. It includes signer verification and requirements for the EU, UK and Türkiye.
+
 ## Go from a report to a protected handoff.
 
 Export a report from the Docs tab and continue in PDF. Choose compatible signing options, then retain a Bsecure copy through the encrypted-work workflow when the signed output should be password-encrypted.
