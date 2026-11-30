@@ -88,6 +88,12 @@ Business rules can govern the destination and protection choices. Original-remov
 
 [Follow the PDF finishing and archiving workflows](docs/PDF-WORKFLOWS.md).
 
+## Choose safeguards for sharing, signing and archiving
+
+Review supported metadata, attachments, comments and incomplete redactions before sending a PDF. Standard password-protected PDF uses AES-256 for compatible readers. Bsecure is a separate encrypted container shared with Office and Encryptor. Confirm certificate compatibility and verify the signed PDF itself before retaining an encrypted copy. PDF/A-2b checks help assess archival format. Choose encryption for the archive separately. [Visual signing, certificate verification and EU, UK and Türkiye guidance](docs/PDF-SIGNING.md).
+
+[How protection works across the Belge Secure family](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SECURITY-AND-PRIVACY.md).
+
 ## Make delivery a deliberate step.
 
 Choose PDF when delivery means more than exporting a page: you want to review what goes out, choose an appropriate signature, keep a document record and manage the protected or archived result.
