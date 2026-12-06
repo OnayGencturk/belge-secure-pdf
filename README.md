@@ -1,5 +1,7 @@
 # Belge Secure PDF
 
+**Use PDF in Belge Secure Office** · [Download Office Alpha 1 for Windows x64 (.zip)](https://github.com/OnayGencturk/belge-secure-office/releases/download/v0.4.63-alpha.1/BelgeSecure-Office-Alpha-1-Windows-x64.zip) · [Installation guide](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/INSTALLATION.md)
+
 **Finish, sign and protect the file you share.**
 
 Bring the last stages of a document together: page work, privacy review, compatible certificate signing, a signing record and a protected copy. PDF also connects scanned or archived material to the rest of your Office work.
